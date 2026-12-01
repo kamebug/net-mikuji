@@ -1,8 +1,8 @@
 {
   "lottery": "loto7",
   "label": "Loto7",
-  "last_updated": "2026-11-23",
-  "total_draws": 704,
+  "last_updated": "2026-12-01",
+  "total_draws": 705,
   "draws": [
     {
       "round": 1,
@@ -11970,6 +11970,23 @@
       "bonus": [
         21,
         30
+      ]
+    },
+    {
+      "round": 705,
+      "date": "2026-11-27",
+      "numbers": [
+        3,
+        4,
+        7,
+        11,
+        25,
+        31,
+        34
+      ],
+      "bonus": [
+        10,
+        36
       ]
     }
   ]

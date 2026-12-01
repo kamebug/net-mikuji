@@ -1,8 +1,8 @@
 {
   "lottery": "miniloto",
   "label": "Mini Loto",
-  "last_updated": "2026-11-23",
-  "total_draws": 1413,
+  "last_updated": "2026-12-01",
+  "total_draws": 1414,
   "draws": [
     {
       "round": 1,
@@ -19784,6 +19784,20 @@
       ],
       "bonus": [
         24
+      ]
+    },
+    {
+      "round": 1414,
+      "date": "2026-11-24",
+      "numbers": [
+        2,
+        10,
+        11,
+        24,
+        31
+      ],
+      "bonus": [
+        3
       ]
     }
   ]
